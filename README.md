@@ -16,6 +16,10 @@ Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando 
 | 06 | [Boas mensagens de commit e aliases](aula-06/README.md) | [YouTube](https://youtu.be/i17lW9RgxjU) | 25/12/2026 |
 | 07 | [Conta, SSH e token, clone, push e pull](aula-07/README.md) | [YouTube](https://youtu.be/u_XnPtN-HrU) | 30/12/2026 |
 | 08 | [fetch, rebase e conflitos](aula-08/README.md) | [YouTube](https://youtu.be/7kJIYFrbliA) | 01/01/2027 |
+| 09 | [Pull request: criar, revisar e juntar](aula-09/README.md) | [YouTube](https://youtu.be/Dbl23VY5WnE) | 06/01/2027 |
+| 10 | [Issues, Projects e templates](aula-10/README.md) | [YouTube](https://youtu.be/3Qov4VgVERY) | 08/01/2027 |
+| 11 | [Codespaces: criar, usar, cotas e custos](aula-11/README.md) | [YouTube](https://youtu.be/_7OnXPPWuy8) | 13/01/2027 |
+| 12 | [devcontainer.json: ambiente reproduzível](aula-12/README.md) | [YouTube](https://youtu.be/PduzhNtSPag) | 15/01/2027 |
 
 ## Como acompanhar
 1. Abra a pasta da aula.
