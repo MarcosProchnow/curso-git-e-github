@@ -11,6 +11,7 @@ Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando 
 | 01 | [O que são Git e GitHub, instalação e configuração](aula-01/README.md) | [YouTube](https://youtu.be/lr7leFZpcuo) | 09/12/2026 |
 | 02 | [Primeiro repositório: init, status, add, commit e log](aula-02/README.md) | [YouTube](https://youtu.be/uuDqOFsOLfQ) | 11/12/2026 |
 | 03 | [Branches e merge](aula-03/README.md) | [YouTube](https://youtu.be/imAv1KabLEo) | 16/12/2026 |
+| 04 | [gitignore, stash, restore, reset e revert](aula-04/README.md) | [YouTube](https://youtu.be/xnUncLtQn1Q) | 18/12/2026 |
 
 ## Como acompanhar
 1. Abra a pasta da aula.
