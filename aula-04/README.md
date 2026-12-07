@@ -24,7 +24,7 @@ git commit -m "Ignora segredos e logs"
 ```
 Depois do `.gitignore`, os dois arquivos somem do status. O próprio `.gitignore` vai para o repositório.
 
-![gitignore](img/aula-04/01-gitignore.png)
+![gitignore](img/01-gitignore.png)
 
 ### 2. Guardar um trabalho pela metade
 ```
@@ -37,7 +37,7 @@ cat bolo.txt
 ```
 O `stash` guarda a mudança e limpa a pasta. O `pop` traz de volta.
 
-![stash](img/aula-04/02-stash.png)
+![stash](img/02-stash.png)
 
 ### 3. Descartar uma mudança
 Com a cobertura ainda no arquivo, sem commit:
@@ -47,7 +47,7 @@ cat bolo.txt
 ```
 O arquivo volta ao último commit. Na gravação, este passo e os seguintes começaram de um repositório limpo.
 
-![restore](img/aula-04/03-restore.png)
+![restore](img/03-restore.png)
 
 ### 4. Desfazer o git add
 ```
@@ -59,7 +59,7 @@ git status -s
 ```
 O arquivo sai da área de preparação, e a mudança continua nele.
 
-![restore staged](img/aula-04/04-restore-staged.png)
+![restore staged](img/04-restore-staged.png)
 
 ### 5. Refazer o último commit
 ```
@@ -73,7 +73,7 @@ git log --oneline
 ```
 O commit sai do histórico e a mudança continua preparada.
 
-![reset soft](img/aula-04/05-reset-soft.png)
+![reset soft](img/05-reset-soft.png)
 
 ### 6. Corrigir sem apagar a história
 ```
@@ -85,9 +85,9 @@ git log --oneline
 ```
 O `revert` cria um commit que faz o contrário. É o caminho para commits já compartilhados.
 
-![revert](img/aula-04/06-revert.png)
+![revert](img/06-revert.png)
 
-![histórico com revert](img/aula-04/07-revert-log.png)
+![histórico com revert](img/07-revert-log.png)
 
 ### 7. Apagar commit e mudanças
 ```
@@ -97,7 +97,7 @@ git reset --hard HEAD~1
 git log --oneline
 cat bolo.txt
 ```
-![reset hard](img/aula-04/08-reset-hard.png)
+![reset hard](img/08-reset-hard.png)
 
 ## Resultado esperado
 A pimenta some do arquivo e do histórico. O erro do sal e a correção continuam registrados.

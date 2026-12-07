@@ -12,6 +12,10 @@ Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando 
 | 02 | [Primeiro repositório: init, status, add, commit e log](aula-02/README.md) | [YouTube](https://youtu.be/uuDqOFsOLfQ) | 11/12/2026 |
 | 03 | [Branches e merge](aula-03/README.md) | [YouTube](https://youtu.be/imAv1KabLEo) | 16/12/2026 |
 | 04 | [gitignore, stash, restore, reset e revert](aula-04/README.md) | [YouTube](https://youtu.be/xnUncLtQn1Q) | 18/12/2026 |
+| 05 | [reflog, blame, bisect e cherry-pick](aula-05/README.md) | [YouTube](https://youtu.be/KJLQPRBnQ_I) | 23/12/2026 |
+| 06 | [Boas mensagens de commit e aliases](aula-06/README.md) | [YouTube](https://youtu.be/i17lW9RgxjU) | 25/12/2026 |
+| 07 | [Conta, SSH e token, clone, push e pull](aula-07/README.md) | [YouTube](https://youtu.be/u_XnPtN-HrU) | 30/12/2026 |
+| 08 | [fetch, rebase e conflitos](aula-08/README.md) | [YouTube](https://youtu.be/7kJIYFrbliA) | 01/01/2027 |
 
 ## Como acompanhar
 1. Abra a pasta da aula.
