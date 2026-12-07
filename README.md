@@ -1,0 +1,20 @@
+# Git e GitHub na Prática
+
+Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando até Codespaces e GitHub Actions. São 24 aulas, 2 por semana.
+
+[Playlist do curso no YouTube](https://www.youtube.com/playlist?list=PLT45dMSb2C_I)
+
+## Aulas
+
+| Aula | Material | Vídeo | Disponível em |
+|---|---|---|---|
+| 01 | [O que são Git e GitHub, instalação e configuração](aula-01/README.md) | [YouTube](https://youtu.be/lr7leFZpcuo) | 09/12/2026 |
+| 02 | [Primeiro repositório: init, status, add, commit e log](aula-02/README.md) | [YouTube](https://youtu.be/uuDqOFsOLfQ) | 11/12/2026 |
+| 03 | [Branches e merge](aula-03/README.md) | [YouTube](https://youtu.be/imAv1KabLEo) | 16/12/2026 |
+
+## Como acompanhar
+1. Abra a pasta da aula.
+2. Assista ao vídeo e digite os comandos no seu computador.
+3. Pratique em uma pasta de teste, nunca em um projeto importante.
+
+Os nomes e e-mails usados nos exemplos são fictícios.
