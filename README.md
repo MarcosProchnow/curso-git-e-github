@@ -18,8 +18,10 @@ Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando 
 | 08 | [fetch, rebase e conflitos](aula-08/README.md) | [YouTube](https://youtu.be/7kJIYFrbliA) | 01/01/2027 |
 | 09 | [Pull request: criar, revisar e juntar](aula-09/README.md) | [YouTube](https://youtu.be/Dbl23VY5WnE) | 06/01/2027 |
 | 10 | [Issues, Projects e templates](aula-10/README.md) | [YouTube](https://youtu.be/3Qov4VgVERY) | 08/01/2027 |
-| 11 | [Codespaces: criar, usar, cotas e custos](aula-11/README.md) | [YouTube](https://youtu.be/_7OnXPPWuy8) | 13/01/2027 |
-| 12 | [devcontainer.json: ambiente reproduzível](aula-12/README.md) | [YouTube](https://youtu.be/PduzhNtSPag) | 15/01/2027 |
+| 11 | [Codespaces: criar, usar, cotas e custos](aula-11/README.md) | [YouTube](https://youtu.be/_7OnXPPWuy8) e [parte 2](https://youtu.be/gJiziJIJC3c) | 13/01/2027 |
+| 12 | [devcontainer.json: ambiente reproduzível](aula-12/README.md) | [YouTube](https://youtu.be/PduzhNtSPag) e [parte 2](https://youtu.be/lxPZn1LVgT8) | 15/01/2027 |
+| 13 | [Codespaces: portas, secrets, prebuilds e VS Code local](aula-13/README.md) | [YouTube](https://youtu.be/OO7UjbOjSdg) e [parte 2](https://youtu.be/OM94TtTR4WA) | 20/01/2027 |
+| 14 | [Projeto: um Codespace pronto para uma aula](aula-14/README.md) | [YouTube](https://youtu.be/zLx6lrJx1Qo) e [parte 2](https://youtu.be/YoL0ayDETw0) | 22/01/2027 |
 
 ## Como acompanhar
 1. Abra a pasta da aula.

@@ -58,6 +58,7 @@ Depois de apagar, a lista não mostra mais o Codespace.
 
 ## Vídeo
 - [Assistir à aula 11](https://youtu.be/_7OnXPPWuy8) (disponível a partir de 13/01/2027)
+- [Parte 2, pelo navegador](https://youtu.be/gJiziJIJC3c) (disponível a partir de 13/01/2027, 16h)
 - [Playlist do curso](https://www.youtube.com/playlist?list=PLT45dMSb2C_I)
 - [Repositório de treino](https://github.com/MarcosProchnow/curso-git-pratica)
 

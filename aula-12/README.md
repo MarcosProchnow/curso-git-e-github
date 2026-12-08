@@ -68,6 +68,7 @@ O Python responde e o pacote instalado pelo comando funciona.
 
 ## Vídeo
 - [Assistir à aula 12](https://youtu.be/PduzhNtSPag) (disponível a partir de 15/01/2027)
+- [Parte 2, pelo navegador](https://youtu.be/lxPZn1LVgT8) (disponível a partir de 15/01/2027, 16h)
 - [Playlist do curso](https://www.youtube.com/playlist?list=PLT45dMSb2C_I)
 - [Repositório de treino](https://github.com/MarcosProchnow/curso-git-pratica)
 
