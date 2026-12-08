@@ -26,6 +26,12 @@ Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando 
 | 16 | [Primeiro CI: testes em push e pull request](aula-16/README.md) | [YouTube](https://youtu.be/MydL0CJiqf4) | 29/01/2027 |
 | 17 | [Secrets, variables e environments](aula-17/README.md) | [YouTube](https://youtu.be/a5QcwGSYlF4) | 03/02/2027 |
 | 18 | [Matrix, cache e artifacts](aula-18/README.md) | [YouTube](https://youtu.be/q935q-6ivJk) | 05/02/2027 |
+| 19 | [CD: deploy no GitHub Pages](aula-19/README.md) | [YouTube](https://youtu.be/XRo9ZZp0YbE) | 10/02/2027 |
+| 20 | [Workflows reutilizáveis, cron e Dependabot](aula-20/README.md) | [YouTube](https://youtu.be/BsurM0A5tw0) | 12/02/2027 |
+| 21 | [Proteção de branch, rulesets e CODEOWNERS](aula-21/README.md) | [YouTube](https://youtu.be/V_DDf9xLMEc) | 17/02/2027 |
+| 22 | [Releases, tags e versionamento semântico](aula-22/README.md) | [YouTube](https://youtu.be/vjjSn6Oy_CI) | 19/02/2027 |
+| 23 | [Segurança: secret scanning, Dependabot, 2FA e permissões](aula-23/README.md) | [YouTube](https://youtu.be/87mW2dxPyf0) | 24/02/2027 |
+| 24 | [Projeto final: fork, PR, CI e release](aula-24/README.md) | [YouTube](https://youtu.be/kdmvO9ryjqI) | 26/02/2027 |
 
 ## Como acompanhar
 1. Abra a pasta da aula.
