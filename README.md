@@ -22,6 +22,10 @@ Material de apoio do curso do canal **Professor Prochnow**: do primeiro comando 
 | 12 | [devcontainer.json: ambiente reproduzível](aula-12/README.md) | [YouTube](https://youtu.be/PduzhNtSPag) e [parte 2](https://youtu.be/lxPZn1LVgT8) | 15/01/2027 |
 | 13 | [Codespaces: portas, secrets, prebuilds e VS Code local](aula-13/README.md) | [YouTube](https://youtu.be/OO7UjbOjSdg) e [parte 2](https://youtu.be/OM94TtTR4WA) | 20/01/2027 |
 | 14 | [Projeto: um Codespace pronto para uma aula](aula-14/README.md) | [YouTube](https://youtu.be/zLx6lrJx1Qo) e [parte 2](https://youtu.be/YoL0ayDETw0) | 22/01/2027 |
+| 15 | [GitHub Actions: workflow, eventos, jobs e runners](aula-15/README.md) | [YouTube](https://youtu.be/QM6kO9kE99A) | 27/01/2027 |
+| 16 | [Primeiro CI: testes em push e pull request](aula-16/README.md) | [YouTube](https://youtu.be/MydL0CJiqf4) | 29/01/2027 |
+| 17 | [Secrets, variables e environments](aula-17/README.md) | [YouTube](https://youtu.be/a5QcwGSYlF4) | 03/02/2027 |
+| 18 | [Matrix, cache e artifacts](aula-18/README.md) | [YouTube](https://youtu.be/q935q-6ivJk) | 05/02/2027 |
 
 ## Como acompanhar
 1. Abra a pasta da aula.
